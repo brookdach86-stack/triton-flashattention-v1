@@ -1,5 +1,5 @@
 <!--
-@Author: Wain (brookdach86-stack@users.noreply.github.com)
+@Author: Wei Luo (brookdach86-stack@users.noreply.github.com)
 @GitHub: https://github.com/brookdach86-stack
 @Note: 本内容为原创，转载请注明来源。基于学习路径迭代：CSAPP Lab → CUDA Kernel → Triton → LLM Inference
 -->
